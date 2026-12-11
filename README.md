@@ -39,6 +39,6 @@ Works with Claude Code and any agent that supports `SKILL.md` skills.
 
 The free skill runs a quick 18-combination loop. The Full Edition runs the full 68-combination collide with a written first-principles judge, plus an analogy hunt (borrow a solution from a field that already solved your problem's structure), an assumption flip for crowded markets, a select-and-test workflow, a 60-field deck with random-draw rules, the graded research behind each step, and Claude Code slash commands.
 
-Get it on Agensi: [Neurodivergent AI](https://agensi.io/skills/neurodivergent-ai-ideas-from-unpredictable-fields)
+Get it on Agensi: [Neurodivergent AI](https://www.agensi.io/r/KAYA?to=/skills/neurodivergent-ai-ideas-from-unpredictable-fields&utm_source=github)
 
 Made by [Kaya Tan](https://kayatan.dev). MIT licence.
