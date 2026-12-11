@@ -1,6 +1,6 @@
 # Neurodivergent AI
 
-**Your AI gives the same ideas as everyone else's. This skill makes it stop.**
+**Breakthrough ideas your competitors' AI won't give them**
 
 Language models are trained to say the most likely thing. So when you ask for "creative ideas", you get the ideas every other founder, marketer and student got that morning. In a 2024 *Science Advances* study, stories written with GPT-4's ideas were rated more creative one by one, and more alike as a group.
 
@@ -39,10 +39,6 @@ Works with Claude Code and any agent that supports `SKILL.md` skills.
 
 The free skill runs a quick 18-combination loop. The Full Edition runs the full 68-combination collide with a written first-principles judge, plus an analogy hunt (borrow a solution from a field that already solved your problem's structure), an assumption flip for crowded markets, a select-and-test workflow, a 60-field deck with random-draw rules, the graded research behind each step, and Claude Code slash commands.
 
-Get it on Agensi: AGENSI_LINK
-
-## About the name
-
-It's named for thinking that refuses the default path. The method comes from creativity research (cited in the skill with evidence grades), not from a model of any neurotype.
+Get it on Agensi: [Neurodivergent AI](https://agensi.io/skills/neurodivergent-ai-unexpected-ideas-from-distant-fields)
 
 Made by [Kaya Tan](https://kayatan.dev). MIT licence.
