@@ -10,7 +10,7 @@ I built this skill to push my agent off that path on purpose, then drag it back 
 
 **It throws away its first answers.** The obvious ideas get written down, labelled "obvious", and kept only as a baseline.
 
-**It tries every combination.** The agent lists things your audience already trusts (familiar) and mechanisms stolen from distant fields, picked partly at random so it can't choose the predictable ones (unusual). Then it tries every familiar × unusual pair and every unusual × unusual pair. Nothing is skipped for looking strange.
+**It tries every combination.** The agent lists things your audience already trusts (familiar) and mechanisms stolen from unpredictable fields, picked partly at random so it can't choose the predictable ones (unusual). Then it tries every familiar × unusual pair and every unusual × unusual pair. Nothing is skipped for looking strange.
 
 **It judges on fundamentals, not norms.** Each surviving idea is reduced to what must be true for it to work. "Nobody in this industry does that" doesn't count against it. "People only have so much attention" does. The agent attacks every idea, then picks one and explains why.
 
@@ -39,6 +39,6 @@ Works with Claude Code and any agent that supports `SKILL.md` skills.
 
 The free skill runs a quick 18-combination loop. The Full Edition runs the full 68-combination collide with a written first-principles judge, plus an analogy hunt (borrow a solution from a field that already solved your problem's structure), an assumption flip for crowded markets, a select-and-test workflow, a 60-field deck with random-draw rules, the graded research behind each step, and Claude Code slash commands.
 
-Get it on Agensi: [Neurodivergent AI](https://agensi.io/skills/neurodivergent-ai-unexpected-ideas-from-distant-fields)
+Get it on Agensi: [Neurodivergent AI](https://agensi.io/skills/neurodivergent-ai-ideas-from-unpredictable-fields)
 
 Made by [Kaya Tan](https://kayatan.dev). MIT licence.
